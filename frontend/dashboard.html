@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Goal Portal Dashboard</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark px-3">
+
+    <span class="navbar-brand">
+        Goal Portal
+    </span>
+
+    <div>
+
+        <a class="btn btn-light me-2"
+           href="dashboard.html">
+           Dashboard
+        </a>
+
+        <a class="btn btn-light me-2"
+           href="create-goal.html">
+           Create Goal
+        </a>
+
+        <a class="btn btn-light"
+           href="goals.html">
+           Goals
+        </a>
+
+    </div>
+
+</nav>
+
+<div class="container mt-5">
+
+    <h1 class="text-center mb-5">
+        Goal Tracking Dashboard
+    </h1>
+
+    <div class="row">
+
+        <div class="col-md-3">
+
+            <div class="card dashboard-card">
+
+                <h3>Total Goals</h3>
+
+                <h1 id="totalGoals">0</h1>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="card dashboard-card">
+
+                <h3>Approved Goals</h3>
+
+                <h1 id="approvedGoals">0</h1>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="card dashboard-card">
+
+                <h3>Pending Goals</h3>
+
+                <h1 id="pendingGoals">0</h1>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="card dashboard-card">
+
+                <h3>Average Progress</h3>
+
+                <h1 id="averageProgress">0%</h1>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="card p-4 mt-5">
+
+        <h3 class="text-center mb-4">
+            Goal Analytics
+        </h3>
+
+        <canvas id="goalChart"></canvas>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
